@@ -1,5 +1,3 @@
-import org.jetbrains.intellij.platform.gradle.TestFrameworkType
-
 plugins {
     id("java")
     id("org.jetbrains.intellij.platform") version "2.10.5"
@@ -18,16 +16,13 @@ repositories {
 dependencies {
     intellijPlatform {
         intellijIdea("2025.3")
-        bundledPlugin("com.intellij.java")
-        testFramework(TestFrameworkType.Platform)
     }
-
-    testImplementation(platform("org.junit:junit-bom:5.10.0"))
-    testImplementation("org.junit.jupiter:junit-jupiter")
-    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
 intellijPlatform {
+    instrumentCode = false
+    buildSearchableOptions = false
+
     pluginConfiguration {
         changeNotes = providers.environmentVariable("RELEASE_NOTES").getOrElse("")
     }
@@ -35,8 +30,4 @@ intellijPlatform {
     publishing {
         token = providers.environmentVariable("PUBLISH_TOKEN")
     }
-}
-
-tasks.test {
-    useJUnitPlatform()
 }

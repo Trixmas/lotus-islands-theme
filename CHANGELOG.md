@@ -6,6 +6,18 @@ workflow reads the same section from the tagged commit for JetBrains Marketplace
 
 ## [Unreleased]
 
+## [1.2.2]
+
+### Changed
+
+- Reduced the plugin archive size by about 19% by sharing UI settings across theme variants.
+
+### Fixed
+
+- Fixed black backgrounds in the Run/Debug Configurations tree across Light, Dark, and Midnight variants.
+- Removed the rectangular toolbar background that appeared when the IDE window lost focus.
+- Restored IntelliJ's built-in dropdown and window border handling.
+
 ## [1.2.1]
 
 ### Changed

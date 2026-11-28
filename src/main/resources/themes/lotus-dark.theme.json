@@ -51,7 +51,7 @@
       "borderWidth": 8
     },
     "MainWindow.background": "frame",
-    "StatusBar.borderColor": "transparent",
+    "StatusBar.borderColor": "background",
     "MainToolbar.borderColor": "transparent",
     "*": {
       "foreground": "foreground",
@@ -76,6 +76,7 @@
       "lineSeparatorColor": "treeSelection",
       "focusColor": "primary"
     },
+    "MainToolbar.inactiveBackground": "background",
     "EditorTabs": {
       "background": "background",
       "underlinedBorderColor": "primary",
@@ -150,9 +151,6 @@
       "ArrowButton.nonEditableBackground": "background",
       "disabledForeground": "mutedForeground",
       "disabledBackground": "background"
-    },
-    "ComboPopup": {
-      "border": "border"
     },
     "CompletionPopup": {
       "matchForeground": "Blue10",
@@ -456,9 +454,6 @@
     "SplitPane": {
       "highlight": "background"
     },
-    "StatusBar": {
-      "borderColor": "background"
-    },
     "TabbedPane": {
       "foreground": "foreground",
       "background": "background",
@@ -481,7 +476,7 @@
       "focusCellBackground": "selectionBackground",
       "lightSelectionForeground": "selectionForeground",
       "lightSelectionInactiveForeground": "text",
-      "lightSelectionInactiveBackground": "background",
+      "lightSelectionInactiveBackground": "highlight",
       "selectionInactiveForeground": "foreground"
     },
     "TableHeader": {
@@ -522,10 +517,7 @@
     },
     "TitlePane": {
       "background": "background",
-      "inactiveBackground": "disabled",
-      "Button": {
-        "hoverBackground": "transparent"
-      }
+      "inactiveBackground": "disabled"
     },
     "ColorPalette": {
       "toggle-on-bg": "primaryButton",
@@ -602,7 +594,6 @@
     },
     "Tree": {
       "foreground": "foreground",
-      "background": "transparent",
       "selectionForeground": "selectionForeground",
       "selectionBackground": "selectionBackground",
       "selectionInactiveBackground": "Blue1",
@@ -668,9 +659,6 @@
         "selectionBackground": "selectionBackground",
         "selectionInactiveBackground": "background"
       }
-    },
-    "Window": {
-      "border": "muted"
     },
     "window": "background",
     "windowBorder": "muted",
