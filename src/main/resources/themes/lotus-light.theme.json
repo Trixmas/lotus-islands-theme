@@ -486,7 +486,7 @@
       "focusCellBackground": "selectionBackground",
       "lightSelectionForeground": "selectionForeground",
       "lightSelectionInactiveForeground": "text",
-      "lightSelectionInactiveBackground": "background",
+      "lightSelectionInactiveBackground": "highlight",
       "selectionInactiveForeground": "foreground"
     },
     "TableHeader": {
@@ -527,10 +527,7 @@
     },
     "TitlePane": {
       "background": "background",
-      "inactiveBackground": "disabled",
-      "Button": {
-        "hoverBackground": "transparent"
-      }
+      "inactiveBackground": "disabled"
     },
     "ColorPalette": {
       "toggle-on-bg": "primaryButton",
