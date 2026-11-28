@@ -51,7 +51,7 @@
       "arc": 24,
       "borderWidth": 8
     },
-    "StatusBar.borderColor": "transparent",
+    "StatusBar.borderColor": "background",
     "MainToolbar.borderColor": "transparent",
     "*": {
       "foreground": "foreground",
@@ -76,6 +76,7 @@
       "lineSeparatorColor": "border",
       "focusColor": "primary"
     },
+    "MainToolbar.inactiveBackground": "background",
     "EditorTabs": {
       "background": "background",
       "underlinedBorderColor": "primary",
@@ -151,9 +152,6 @@
       "ArrowButton.nonEditableBackground": "background",
       "disabledForeground": "mutedForeground",
       "disabledBackground": "disabled"
-    },
-    "ComboPopup": {
-      "border": "border"
     },
     "CompletionPopup": {
       "matchForeground": "Blue3",
@@ -466,9 +464,6 @@
     "SplitPane": {
       "highlight": "background"
     },
-    "StatusBar": {
-      "borderColor": "background"
-    },
     "TabbedPane": {
       "foreground": "foreground",
       "background": "background",
@@ -615,7 +610,6 @@
     },
     "Tree": {
       "foreground": "foreground",
-      "background": "transparent",
       "selectionForeground": "selectionForeground",
       "selectionBackground": "selectionBackground",
       "selectionInactiveBackground": "Blue12",
@@ -681,9 +675,6 @@
         "selectionBackground": "selectionBackground",
         "selectionInactiveBackground": "background"
       }
-    },
-    "Window": {
-      "border": "border"
     },
     "window": "background",
     "windowBorder": "border",

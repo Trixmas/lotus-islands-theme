@@ -79,6 +79,7 @@
       "lineSeparatorColor": "border",
       "focusColor": "primary"
     },
+    "MainToolbar.inactiveBackground": "background",
     "EditorTabs": {
       "background": "background",
       "underlinedBorderColor": "primary",
@@ -154,9 +155,6 @@
       "ArrowButton.nonEditableBackground": "background",
       "disabledForeground": "mutedForeground",
       "disabledBackground": "disabled"
-    },
-    "ComboPopup": {
-      "border": "border"
     },
     "CompletionPopup": {
       "matchForeground": "accentForeground",
@@ -615,7 +613,6 @@
     },
     "Tree": {
       "foreground": "foreground",
-      "background": "transparent",
       "selectionForeground": "selectionForeground",
       "selectionBackground": "selectionBackground",
       "selectionInactiveBackground": "inactiveSelectionBackground",
@@ -681,9 +678,6 @@
         "selectionBackground": "selectionBackground",
         "selectionInactiveBackground": "background"
       }
-    },
-    "Window": {
-      "border": "border"
     },
     "window": "background",
     "windowBorder": "border",
