@@ -28,6 +28,9 @@ dependencies {
 }
 
 intellijPlatform {
+    instrumentCode = false
+    buildSearchableOptions = false
+
     pluginConfiguration {
         changeNotes = providers.environmentVariable("RELEASE_NOTES").getOrElse("")
     }

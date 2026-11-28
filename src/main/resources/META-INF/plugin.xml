@@ -26,9 +26,9 @@
     <idea-version since-build="253"/>
     <depends>com.intellij.modules.platform</depends>
     <extensions defaultExtensionNs="com.intellij">
-        <!-- Add your extensions here -->
         <themeProvider id="fr.moussax.lotus-islands-theme.dark" path="/themes/lotus-dark.theme.json"/>
         <themeProvider id="fr.moussax.lotus-islands-theme.light" path="/themes/lotus-light.theme.json"/>
+        <!-- ponytail: kept ToolWindow.Button.selectedBackground in each child theme because IntelliJ inserts its default before inheritance. -->
         <themeProvider id="fr.moussax.lotus-islands-theme.midnight" path="/themes/lotus-midnight.theme.json"/>
         <themeProvider id="fr.moussax.lotus-islands-theme.iridium.light" path="/themes/lotus-iridium-light.theme.json"/>
         <themeProvider id="fr.moussax.lotus-islands-theme.iridium.dark" path="/themes/lotus-iridium-dark.theme.json"/>
