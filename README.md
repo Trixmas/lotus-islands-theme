@@ -3,31 +3,50 @@
 ![JetBrains Plugin](https://img.shields.io/badge/JetBrains-2025.3+-000000?style=flat&logo=jetbrains&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
 
-Lotus Islands Theme brings nine UI themes and matching editor color schemes to JetBrains IDEs with the Islands UI (2025.3+). The palettes share readable syntax, visible keyboard focus, and clear borders around editor and tool-window islands.
+Lotus Islands Theme brings nine UI themes and matching editor color schemes to JetBrains IDEs with the Islands UI (2025.3+).
+
+Three distinct palettes, each available in Light, Dark, and Midnight. Designed around readable syntax highlighting, visible keyboard focus, and clear separation between interface elements.
 
 ## Themes
 
-| Palette | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| **Classic**: Violet accents and neutral surfaces | Lotus Classic Light | Lotus Classic Dark | Lotus Classic Midnight |
-| **Copper**: Terracotta accents, warm surfaces, and bronze function declarations | Lotus Copper Light | Lotus Copper Dark | Lotus Copper Midnight |
-| **Iridium**: Steel-blue accents, cool slate surfaces, and indigo keywords | Lotus Iridium Light | Lotus Iridium Dark | Lotus Iridium Midnight |
+### Classic
 
-Light uses a nearly white editor, Dark uses charcoal, and Midnight uses a near-black canvas.
+Violet accents and neutral surfaces.
+
+![Lotus Classic Dark](docs/lotus-classic-dark.png)
+
+| Light | Midnight |
+| :---: | :---: |
+| ![Lotus Classic Light](docs/lotus-classic-light.png) | ![Lotus Classic Midnight](docs/lotus-classic-midnight.png) |
+
+### Copper
+
+Terracotta accents, warm surfaces, and bronze function declarations.
+
+![Lotus Copper Dark](docs/lotus-copper-dark.png)
+
+| Light | Midnight |
+| :---: | :---: |
+| ![Lotus Copper Light](docs/lotus-copper-light.png) | ![Lotus Copper Midnight](docs/lotus-copper-midnight.png) |
+
+### Iridium
+
+Steel-blue accents, cool slate surfaces, and indigo keywords.
+
+![Lotus Iridium Dark](docs/lotus-iridium-dark.png)
+
+| Light | Midnight |
+| :---: | :---: |
+| ![Lotus Iridium Light](docs/lotus-iridium-light.png) | ![Lotus Iridium Midnight](docs/lotus-iridium-midnight.png) |
 
 ## Installation
 
-1. In your IDE, open **Settings → Plugins → Marketplace**.
+1. Open **Settings → Plugins**.
 2. Search for **Lotus Islands Theme** and install it.
-3. Open **Settings → Appearance & Behavior → Appearance** and choose a Lotus theme.
+3. Go to **Settings → Appearance & Behavior → Appearance**.
+4. Select your preferred Lotus theme.
 
-## Screenshots
-
-| Palette | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| **Classic** | ![Lotus Classic Light editor and Islands UI](docs/lotus-light.png) | ![Lotus Classic Dark editor and Islands UI](docs/lotus-dark.png) | ![Lotus Classic Midnight editor and Islands UI](docs/lotus-midnight.png) |
-| **Copper** | ![Lotus Copper Light editor and Islands UI](docs/lotus-copper-light.png) | ![Lotus Copper Dark editor and Islands UI](docs/lotus-copper-dark.png) | ![Lotus Copper Midnight editor and Islands UI](docs/lotus-copper-midnight.png) |
-| **Iridium** | ![Lotus Iridium Light editor and Islands UI](docs/lotus-iridium-light.png) | ![Lotus Iridium Dark editor and Islands UI](docs/lotus-iridium-dark.png) | ![Lotus Iridium Midnight editor and Islands UI](docs/lotus-iridium-midnight.png) |
+Requires a JetBrains IDE with Islands UI support (2025.3+).
 
 ## Release notes
 
@@ -35,5 +54,10 @@ See the [changelog](CHANGELOG.md) for changes in each release.
 
 ## Credits
 
-The original Lotus palette was created by Brian Lai. The editor schemes include colors from [Rainbow Brackets](https://plugins.jetbrains.com/plugin/10080-rainbow-brackets).
+The original Lotus palette was created by Brian Lai.
 
+The editor color schemes incorporate colors from [Rainbow Brackets](https://plugins.jetbrains.com/plugin/10080-rainbow-brackets).
+
+## License
+
+Released under the [MIT License](LICENSE).
